@@ -2,7 +2,7 @@
 # ローカル開発と CI（.github/workflows/）で同じバージョンを使う。
 node = "26.13.1"
 trivy = "0.76.2"
-lefthook = "2.2.2"
+lefthook = "2.2.3"
 
 # パッケージマネージャ。package.json の packageManager と同じ版に揃え、
 # ローカルと CI（.github/workflows/）でロックファイルの解決結果がずれないようにする。
