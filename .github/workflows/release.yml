@@ -27,11 +27,11 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           # mise 本体の版。書かないと mise-action がその日の新しい版を入れ、日によって CI の結果が変わりうる。
           # 上げるのは Renovate（.github/renovate.json5 の github actions のグループ）。
-          version: 2026.12.0
+          version: 2026.12.6
           install_args: node pnpm
 
       - name: Install dependencies
