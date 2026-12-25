@@ -10,5 +10,5 @@
     "conventional-changelog-conventionalcommits": "^10.0.0",
     "semantic-release": "^26.0.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
